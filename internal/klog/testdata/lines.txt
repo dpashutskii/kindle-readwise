@@ -1,0 +1,13 @@
+# Lines in the Kindle's syslog format, one case per line: label, a tab, then the line.
+# Book ids are made up. Times are UTC-5 on the stamp and UTC in the epoch fields.
+open	261108:142354 fastmetrics[7787]: D fastmetrics:KindleFastMetricsPublisher:[137700.000001]: Emitting a new record. SchemaName[ereader_open_book], Fields[{ 	"book_category" : "EBOK", 	"book_format" : "YJ Reflowable", 	"is_downloaded" : 1, 	"is_opened_by_kpp_reader" : "Yes", 	"language" : "en", 	"load_method" : "catalog", 	"start_reading_position" : 385000, 	"weblab_treatment" : "null" } ]. :
+close	261108:143850 fastmetrics[7787]: D fastmetrics:KindleFastMetricsPublisher:[138600.000001]: Emitting a new record. SchemaName[ereader_close_book], Fields[{ 	"close_method" : "GoingToScreensaver", 	"close_position" : 392849, 	"close_timestamp" : 1794166730182, 	"is_opened_by_kpp_reader" : "Yes" } ]. :
+turn	261108:142426 fastmetrics[7787]: D fastmetrics:KindleFastMetricsPublisher:[137771.880453]: Emitting a new record. SchemaName[ereader_book_page_turn], Fields[{ 	"action_id" : "NextPageTurnWithTAP", 	"action_start_time" : 1794165866117, 	"failure_key" : "NextPageTurn.SUCCESS", 	"is_opened_by_kpp_reader" : "Yes", 	"is_virtual_focus_location_used" : "No" } ]. :
+key	261108:142426 fastmetrics[7787]: D fastmetrics:emitPayload:[137771.900000]: Payload key cde_key value B0TESTBOOK1  :
+sleep	261108:143849 powerd[1993]: I lipc:evts:name=goingToScreenSaver, origin=com.lab126.powerd, fparam=2:Event sent
+wake	261108:142253 powerd[1993]: I lipc:evts:name=outOfScreenSaver, origin=com.lab126.powerd, fparam=1:Event sent
+cvmsleep	261108:143849 cvm[6213]: I LipcImpl:Information::Added Event : Source - com.lab126.powerd , Event Name - goingToScreenSaver : Time Start - 1794166729000, End - 1794166729000
+fmsleep	261108:143849 fastmetrics[7787]: D fastmetrics:OnpowerdEventCallback:[138599.972691]:  on OnpowerdEventCallback goingToScreenSaver :
+openfail	261108:142354 fastmetrics[7787]: D fastmetrics:KindleFastMetricsPublisher:[137700.000002]: Emitting a new record. SchemaName[ereader_open_book_failure_backup], Fields[{ 	"start_reading_position" : 1 } ]. :
+timer	261108:143850 cvm[6213]: I ReadingTimerController:Information::Handling Reading event :1: reason :1
+other	261130:000613 syslog-ng[366]: new configuration initialized

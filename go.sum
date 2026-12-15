@@ -1,0 +1,4 @@
+golang.org/x/crypto/x509roots/fallback v0.0.0-20261211175646-6ecee1051c3c h1:gnBgSOAJKsEwE40CXsxADXbPPtvg0WH2/wTPKGzGENY=
+golang.org/x/crypto/x509roots/fallback v0.0.0-20261211175646-6ecee1051c3c/go.mod h1:HPze8vhfG6fO06AM+VSvxRm4E3+5Yk375mgrJ5M2z1E=
+golang.org/x/text v0.45.0 h1:cld7bVBlRl50y3P0xk8sJHwwJGrV9w1Nl2dBJV9SHvs=
+golang.org/x/text v0.45.0/go.mod h1:HyjXI45nxFL2/k49Jgo8aVuS9htpab6JRFtRaNntmaU=

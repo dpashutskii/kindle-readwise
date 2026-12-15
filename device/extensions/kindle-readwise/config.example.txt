@@ -1,0 +1,11 @@
+# kindle-readwise settings. Copy this file to config.txt in the same folder and fill it in.
+
+# Your Readwise access token, from https://readwise.io/access_token
+token = paste-your-token-here
+
+# Post new sessions to your Readwise feed: yes or no.
+feed = no
+
+# When a Kindle book matches more than one book in your Readwise library, the sync waits and
+# "Readwise: sync now" names the candidates. Link it to the right one like this:
+#   link <Kindle book id> = <Readwise book number>
